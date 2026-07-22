@@ -1,0 +1,8 @@
+company:
+  name: ABC Technologies
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
